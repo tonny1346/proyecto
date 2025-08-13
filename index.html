@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supermercado Santa Inés</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+  <!-- Mensaje de bienvenida -->
+  <div id="bienvenida" class="bienvenida">
+    <h1>Bienvenido a<br>Supermercado Santa Inés</h1>
+  </div>
+
+  <!-- Formulario de Login -->
+  <div class="login-box" id="loginBox">
+    <h3>Iniciar sesión</h3>
+    <input type="text" id="loginUsuario" placeholder="Usuario">
+    <input type="password" id="loginContrasena" placeholder="Contraseña">
+    <button id="btnLogin">Iniciar sesión</button>
+    <p><a href="#" id="abrirRegistro">Registrarse</a></p>
+  </div>
+
+  <!-- Modal de Registro -->
+  <div id="registroModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Registro de usuario</h2>
+      <input type="text" id="regNombre" placeholder="Nombres" required>
+      <input type="text" id="regApellido" placeholder="Apellidos" required>
+      <input type="text" id="regCedula" placeholder="Cédula" required>
+      <input type="text" id="regCelular" placeholder="Celular" required>
+      <input type="date" id="regNacimiento" required>
+      <input type="email" id="regCorreo" placeholder="Correo electrónico" required>
+      <input type="password" id="regContrasena" placeholder="Contraseña" required>
+      <input type="password" id="regConfirmar" placeholder="Confirmar contraseña" required>
+      <button id="btnRegistrar">Registrarse</button>
+    </div>
+  </div>
+
+  <!-- Menú de navegación -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li class="dropdown">
+        <a href="#">Catálogos de productos</a>
+        <ul class="dropdown-content">
+          <li><a href="#">Productos fríos</a></li>
+          <li><a href="#">Carnes</a></li>
+          <li><a href="#">Secos</a></li>
+          <li><a href="#">Frutas y verduras</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Mensajes -->
+  <div id="message" class="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
